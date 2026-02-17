@@ -1,0 +1,2 @@
+# JScore
+Covering JS fundamentals.
